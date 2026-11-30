@@ -1,6 +1,6 @@
 {
-  "population": 509453,
-  "as_of": "2026-10-01",
-  "population_kind": "推計人口（暫定表示・住民基本台帳とは別統計）",
-  "updated": false
+  "population": 511872,
+  "as_of": "2026-10-31",
+  "population_kind": "住民基本台帳人口（各月末現在）",
+  "updated": true
 }
